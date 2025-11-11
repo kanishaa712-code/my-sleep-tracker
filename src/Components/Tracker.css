@@ -1,0 +1,97 @@
+/* Container styling */
+body{
+    background-color: #0a0a0b;
+}
+.tracker-container {
+  max-width: 450px;
+  margin: 50px auto;
+  padding: 30px;
+  background-color: #f5f0ff; /* light purple */
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #3a0ca3;
+  transition: transform 0.3s ease;
+  border: 10px dotted #4b0082 ;
+  background-image: url('./bg.avif');
+background-size: cover;       /* Make it cover the container */
+background-position: center;  /* Center the image */
+background-repeat: no-repeat; /* Prevent tiling */
+
+}
+
+.tracker-container:hover {
+  transform: translateY(-5px);
+}
+
+/* Headings */
+h1 {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 10px;
+  color: #f6f6f8;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.2);
+  background-color: #4b0082;
+}
+
+h3 {
+  margin-top: 20px;
+  margin-bottom: 10px;
+  color: #4b0082;
+}
+
+/* Labels */
+label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: 500;
+}
+
+/* Inputs */
+input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 10px;
+  border: 1px solid #b19cd9;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+input:focus {
+  border-color: #6a0dad;
+  box-shadow: 0 0 8px rgba(106,13,173,0.3);
+}
+
+/* Button */
+button {
+  width: 100%;
+  padding: 12px;
+  background-color: #6a0dad; /* purple button */
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background-color: #5f3dc4;
+  box-shadow: 0 5px 15px rgba(106,13,173,0.3);
+}
+
+/* Sleep log labels */
+.tracker-container label:nth-of-type(n+7) {
+  display: inline-block;
+  width: 30%;
+  font-weight: 600;
+  color: #3a0ca3;
+  margin-right: 5px;
+}
+.sleeplog{
+    border: 4px double #4b0082;
+    display: flex;
+    justify-content: space-around;
+}
